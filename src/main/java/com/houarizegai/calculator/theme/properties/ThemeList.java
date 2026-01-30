@@ -13,6 +13,7 @@ public class ThemeList {
     }
 
     public void setThemes(List<Theme> themes) {
+        Objects.requireNonNull(themes, "themes cannot be null");
         this.themes = themes;
     }
 
